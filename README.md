@@ -1,0 +1,2 @@
+# -GAMMA-0.9.5-0.9.5.1-DX8-DX9-Fix-Pack-Mosin-Nagant-Port
+DX8/DX9 fix pack for GAMMA 0.9.5 &amp; 0.9.5.1 (2 builds in one archive). Part 1: restores missing textures/icons (DXT5, 105/57), fixes DotMarks white squares, quarantines Mosin/SVT-40/AVT-40 vs crashes. Part 2 (opt.): Mosin port - new model, anims, iron sights, 2D PU scope. Upgrading from 0.9.5? Delete old ZZZ_DX9_Fix &amp; ZZZ_DX9_Mosin_Port first.
